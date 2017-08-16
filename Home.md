@@ -1,0 +1,17 @@
+* https://dev.twitter.com/oauth/overview/application-permission-model
+* https://developer.chrome.com/extensions/bookmarks
+* https://developer.chrome.com/multidevice/android/customtabs
+* https://twittercommunity.com/t/chrome-extension-authentication-with-twitter/2494
+* http://stackoverflow.com/questions/15291147/chrome-extension-constant-deployment
+* http://stackoverflow.com/questions/7217137/chrome-extension-login-best-practices
+* https://chrome.google.com/webstore/detail/dosiio/admhojmcphjknfpifjchkpbbhphnndgo?utm_source=chrome-app-launcher-info-dialog
+* http://security.stackexchange.com/questions/83831/google-chrome-your-connection-to-website-is-encrypted-with-obsolete-cryptograph
+* http://stackoverflow.com/questions/7860175/is-there-an-api-to-get-google-account-of-chrome-extension-user
+* http://stackoverflow.com/questions/5217994/manipulating-google-chrome-bookmarks-from-external-program-and-make-chrome-awar
+* https://groups.google.com/a/chromium.org/forum/#!myforums
+* http://computers.tutsplus.com/tutorials/quick-tip-make-a-chrome-app-shortcut-for-any-web-app--cms-21221
+* https://developer.chrome.com/extensions/activeTab
+* https://github.com/BoyCook/TwitterJSClient
+* https://github.com/GoogleChrome/chrome-app-samples/tree/master/samples/websocket-server
+* https://stackoverflow.com/questions/24766518/is-possible-to-generate-pdf-in-google-chrome-extension
+* https://chrome.google.com/webstore/detail/lastpass-free-password-ma/hdokiejnpimakedhajhdlcegeplioahd
